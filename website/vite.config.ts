@@ -26,7 +26,7 @@ function pdfPreviews(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/portfolio/',
+  base: '/',
   plugins: [react(), pdfPreviews()],
   // Keeps the logos as files, so they load lazily instead of growing the JS
   build: { assetsInlineLimit: 0 },

@@ -99,13 +99,13 @@ The last three were listed as web applications before this revision. They are Wi
 - React 19 + TypeScript + Vite (the `react-ts` template). Node 24 / npm 12.
 - Plain CSS in one file. Light and dark themes as `light-dark()` pairs: they follow the device unless the theme button pins one.
 - No router, no UI library, no Markdown renderer, no test framework.
-- Hosting: GitHub Pages via GitHub Actions, at `https://shibarashii.github.io/portfolio/` (Vite `base: '/portfolio/'`). The repo is public, which Seanrei accepted on 2026-11-21. The certificates are already public on LinkedIn.
+- Hosting: GitHub Pages via GitHub Actions, at `https://shibarashii.me/` (Vite `base: '/'`). The domain was bought at Namecheap on 2026-11-29 and is set in the repo's Pages settings, with DNS A records for GitHub Pages and `www` as a CNAME to `shibarashii.github.io`. The old `shibarashii.github.io/portfolio/` address redirects to it. The repo is public, which Seanrei accepted on 2026-11-21. The certificates are already public on LinkedIn.
 
 ## Commands
 All of these run from `website/`:
 ```
 Install:    npm ci
-Dev:        npm run dev           # http://localhost:5173/portfolio/
+Dev:        npm run dev           # http://localhost:5173/
 Build:      npm run build         # tsc -b && vite build → website/dist
 Preview:    npm run preview
 Lint:       npm run lint
@@ -120,7 +120,7 @@ portfolio/
 ├── specs/                         ← intents, this spec, plans (agent markdown)
 ├── .github/workflows/deploy.yml   ← build + deploy to GitHub Pages
 └── website/
-    ├── vite.config.ts             ← base '/portfolio/', server.fs.allow ['..']
+    ├── vite.config.ts             ← base '/', server.fs.allow ['..']
     └── src/
         ├── main.tsx, App.tsx      ← App renders the six sections in order
         ├── index.css              ← all styles
@@ -242,7 +242,7 @@ export function Projects() {
 
 ## Success Criteria
 1. `npm run build` passes, and `npm test` passes with the parser cases above.
-2. The deployed site loads at `https://shibarashii.github.io/portfolio/`, and every PDF link opens.
+2. The deployed site loads at `https://shibarashii.me/`, and every PDF link opens.
 3. All 6 sections render in order, each with its subsections as `h3` headings in `content.ts` order. Empty subsections are not shown. Nav links jump to each section.
 4. Every PDF in the "Where the existing PDFs go" table appears where the table says. Civil Service shows as a card with no link.
 5. Course Completions lists every PDF in `completions/` (34 today). Adding a correctly named PDF and pushing makes it appear, with no code change.
