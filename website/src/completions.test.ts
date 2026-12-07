@@ -25,6 +25,12 @@ test('parses a specialization', () => {
   })
 })
 
+test('keeps a two-word issuer whole', () => {
+  const c = parseCompletion(COURSES + '2026-11-28. Google Cloud Introduction to Generative AI.pdf', '/g.pdf')
+  assert.equal(c?.issuer, 'Google Cloud')
+  assert.equal(c?.title, 'Introduction to Generative AI')
+})
+
 test('rejects a name with only one word after the date', () => {
   assert.equal(parseCompletion(COURSES + '2026-10-02. APIs.pdf', '/c.pdf'), null)
 })

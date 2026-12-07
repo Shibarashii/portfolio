@@ -142,7 +142,7 @@ export const projects: Group<Project>[] = [
     ],
   },
   {
-    heading: 'Machine Learning',
+    heading: 'AI & Machine Learning',
     items: [
       {
         title: 'Nail Feature Classifier',
@@ -182,6 +182,19 @@ export const projects: Group<Project>[] = [
           'Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text using LLM-assisted processing.',
           'Integrated the Braille detection model with Flask to provide image-based Braille recognition and text conversion.',
           'Implemented bilingual text processing features, including line and sentence organization, Filipino/English spell checking, LLM-based error correction, missing-character detection, confidence scoring, and detailed reporting.',
+        ],
+      },
+      {
+        // Private repo, so no source link.
+        title: 'Visually Learn Anything',
+        summary: 'A Claude Code plugin that turns “how does X work?” into a short narrated explainer video.',
+        stack: ['TypeScript', 'React', 'Remotion', 'Claude Code', 'ElevenLabs', 'Kokoro'],
+        dates: '2026',
+        built: [
+          'Makes a video with closed captions and a list of the sources every fact cites.',
+          'Structures each lesson with evidence-based instructional design (Merrill’s First Principles of Instruction and Mayer’s multimedia principles), enforced by a validator before any narration is paid for.',
+          'Fits the video to the learner’s prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes.',
+          'Renders animated diagrams, charts and code with Remotion, narrated by ElevenLabs or a free local voice (Kokoro).',
         ],
       },
     ],

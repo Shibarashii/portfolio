@@ -52,15 +52,16 @@ Desktop pairs the first six subsections, two to a row. The last two take a row e
 Logos: Devicon v2.17.0 (MIT), except Claude Code and Antigravity (LobeHub Icons v1.101.0, MIT), Neon and Render (Simple Icons v16.20.0, CC0), and SQL (letters). Linux is Devicon's SVG resized to a WebP, since the SVG is 194 kB. Matplotlib is Devicon's plain version, as in Figma. The GitHub and LinkedIn header icons are Devicon too, drawn inline. The Experience stamps use the DOST seal (Wikimedia Commons, public domain) and the LSPU seal (a file Seanrei sent, 2026-11-23). Brand logos and seals stay their owners'. Licenses are in `src/logos/LICENSES.txt`.
 
 ### Projects shown
-These 8 are the full list, in this order. Facts come from each repo, checked on 2026-11-22.
+These 9 are the full list, in this order. Facts come from each repo, checked on 2026-11-22 (Visually Learn Anything added 2026-12-07 from its local repo).
 
 | Subsection | Project | Stack | Dates | Links |
 |---|---|---|---|---|
 | Web Applications | PC Flipper Toolkit | React, TypeScript, Django REST Framework, PostgreSQL | 2026 | [source](https://github.com/Shibarashii/pc-flipper-toolkit), [live](https://pc-flipper-toolkit.vercel.app) |
 | Web Applications | Thesis Proposal Reviewer | Private, unnamed (2026-11-26) | 2026 | None: private repo (see Open Questions) |
 | Web Applications | Hitboxd | Python, Django | 2026 | [source](https://github.com/Shibarashii/hitboxd) |
-| Machine Learning | Nail Feature Classifier | Python, PyTorch, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
-| Machine Learning | DAMA Braille Converter | Python, YOLO, Flask, OpenCV, LLM | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
+| AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
+| AI & Machine Learning | DAMA Braille Converter | Python, YOLO, Flask, OpenCV, LLM | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
+| AI & Machine Learning | Visually Learn Anything | TypeScript, React, Remotion, Claude Code, ElevenLabs, Kokoro | 2026 | None: private repo |
 | Desktop Applications | Automated Barangay Clearance System | C#, .NET, Windows Forms, SQLite | Dec 2024 | [source](https://github.com/Shibarashii/automated-barangay-clearance-system) |
 | Desktop Applications | Task Management System | C#, .NET, Windows Forms, MySQL, SendGrid | Dec 2023 | [source](https://github.com/Shibarashii/task-management-system) |
 | Desktop Applications | Community Suggestion and Feedback System | C#, .NET, Windows Forms, MySQL | Dec 2023 | [source](https://github.com/Shibarashii/community-suggestion-and-feedback-system) |
@@ -247,7 +248,7 @@ export function Projects() {
 4. Every PDF in the "Where the existing PDFs go" table appears where the table says. Civil Service shows as a card with no link.
 5. Course Completions lists every PDF in `completions/` (34 today). Adding a correctly named PDF and pushing makes it appear, with no code change.
 6. No horizontal scroll at 375px. Lighthouse Accessibility ≥ 95.
-7. The 8 projects in "Projects shown", the leadership and experience from `CurriculumVitae.tex`, and the skills in "Skills shown" are all on the site.
+7. The 9 projects in "Projects shown", the leadership and experience from `CurriculumVitae.tex`, and the skills in "Skills shown" are all on the site.
 8. The visual design rules above hold in both themes, every text color pair meets 4.5:1, and Seanrei has signed off each figure and screenshot.
 9. Every project's details open with the keyboard.
 
