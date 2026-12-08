@@ -121,11 +121,19 @@
 % change the CV first, then copy the change here. Nothing here is new.
 
 %----------HEADING----------
+% Phone number: only in a private build (scripts/build_private.sh), read from
+% records/contact.tex, which git ignores. The committed PDF never has it.
+\def\phone{}
+\ifdefined\withphone
+  \IfFileExists{../../records/contact.tex}{\input{../../records/contact.tex}}
+    {\errmessage{records/contact.tex is missing; see scripts/build_private.sh}}
+\fi
+
 \begin{center}
     \textbf{\Huge \scshape Seanrei Ethan Valdeabella} \\ \vspace{1pt}
-    \small \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}} $|$
+    \small \ifx\phone\empty\else \phone{} $|$ \fi
+    \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}} $|$
     \href{https://linkedin.com/in/seanrei-valdeabella/}{\underline{linkedin.com/in/seanrei-valdeabella}} $|$
-    \href{https://github.com/Shibarashii}{\underline{github.com/Shibarashii}} $|$
     \href{https://shibarashii.me/}{\underline{shibarashii.me}}
 \end{center}
 
