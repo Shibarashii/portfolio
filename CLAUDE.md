@@ -4,6 +4,7 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 
 ## Layout
 - `curriculum_vitae/src/CurriculumVitae.tex`: the CV source (Jake Gutierrez resume template, MIT). The built `CurriculumVitae.pdf` sits next to it and is committed.
+- `resumes/<focus>/`: one-page resumes picked from the CV for a kind of job, each a `.tex` with its built PDF committed beside it. `resumes/ai_engineering/ResumeAIEngineering.tex` is for AI engineering roles (added 2026-12-08).
 - `completions/Course Certificates/`, `completions/Specialization Certificates/`: course and specialization certificates (Meta, Google, IBM, Cisco).
 - `certifications/<Name>/`: industry certifications (ITS Software Development). Score reports hold personal details, so they are gitignored and never published (decided 2026-11-22).
 - `accomplishments/`: awards, OJT, research congress, TOPCIT and similar.
@@ -18,6 +19,7 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 
 ## Commands
 - Build the CV: `cd curriculum_vitae/src && latexmk -pdf CurriculumVitae.tex` (pdflatex, TeX Live).
+- Build a resume the same way from its folder, e.g. `cd resumes/ai_engineering && latexmk -pdf ResumeAIEngineering.tex`. Keep each resume to one page.
 - Clean the CV build files: `latexmk -c`. Build output other than the PDF is gitignored.
 
 ## Website
