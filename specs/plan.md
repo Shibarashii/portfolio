@@ -61,7 +61,7 @@ T4–T7 don't depend on each other, but they all edit `content.ts` and `App.tsx`
 | Risk | Impact | Mitigation |
 |---|---|---|
 | Vite won't serve or bundle PDFs outside `website/` | High | `server.fs.allow: ['..']`. T1 tests it with the CV link before anything else depends on it. |
-| Wrong `base` path breaks assets on Pages | High | `base: '/portfolio/'`, checked on the live URL in T1 |
+| Wrong `base` path breaks assets on Pages | High | `base: '/portfolio/'`, checked on the live URL in T1. Now `base: '/'` since the move to `shibarashii.me` (2026-11-29) |
 | Node can't run the parser test (TS syntax, `.ts` imports) | Med | Parser uses erasable TS only (no enums), and imports keep `.ts` extensions |
 | The first push publishes the CV's personal details | High | Decided 2026-11-22 (spec Open Question 1): the phone number is out of the CV and git history, and the email stays public. |
 | Pages isn't turned on | Med | Seanrei sets Pages Source to GitHub Actions before T1's deploy check |
