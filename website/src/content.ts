@@ -132,6 +132,36 @@ export const projects: Group<Project>[] = [
     heading: 'AI & Machine Learning',
     items: [
       {
+        // Private repo, so no source link.
+        title: 'Visually Learn Anything',
+        summary: 'A Claude Code plugin that generates explainer videos built on evidence-based instructional design: ask “how does X work?” and get a short narrated video.',
+        stack: ['TypeScript', 'Claude Code', 'Subagents', 'Remotion', 'ElevenLabs', 'Kokoro'],
+        dates: '2026',
+        built: [
+          'Makes a video with closed captions and a list of the sources every fact cites, through an eight-step agent workflow: learner check, web research, lesson plan, storyboard, validation, review, narration, and render.',
+          'Grounded every design rule in 28 cited sources, from learning research (Merrill’s First Principles of Instruction, Mayer’s multimedia principles) to AI video-agent papers (Code2Video, OmniManim, TheoremExplainAgent); a validator checks each lesson against those rules.',
+          'Built a render-review loop: it renders sampled frames and measures the drawn geometry to lint overlaps and overflow, then a critic subagent rules each flag and returns JSON fixes, for at most two rounds; a second “mute test” subagent must explain the mechanism from the frames alone.',
+          'Cut the review’s image cost per frame by about 55% (half-resolution frames, and only the frames that change) after the first full run spent about 530k subagent tokens.',
+          'Caches each narrated sentence, so re-renders pay only for changed sentences, with a free local voice (Kokoro) when there is no ElevenLabs key.',
+          'Fits the video to the learner’s prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes.',
+        ],
+      },
+      {
+        // Private repo, so no source link. Keep the system's real name and school off the site.
+        title: 'Thesis Proposal Reviewer',
+        summary: 'Scores a thesis concept paper and says what to fix before it reaches the panel.',
+        stack: ['React', 'TypeScript', 'Express', 'SQLite', 'Ollama', 'Qwen 3.5 9B'],
+        dates: '2026',
+        built: [
+          'Reads a paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.',
+          'Built a five-stage local LLM pipeline: a quality gate, a title check against past theses, an idea check (the three closest past theses, judged by the model), scoring whose answer is checked and retried once if it is malformed, and a verdict.',
+          'Caught 13 of 13 known duplicates in testing, and verified about 80% of the model’s quotes against the paper’s text (59% as exact matches).',
+          'Tested the scores against real panel ratings, with pass rules set before testing and simple baselines to beat; a score calibration fitted on 23 rated papers got pass/fail right for 17 of 23 papers it was not fitted on, against 12 for always guessing the most common result.',
+          'Lets students brainstorm with three AI personas, and faculty review a paper beside the AI’s evaluation.',
+          'Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service, and is covered by 157 automated tests.',
+        ],
+      },
+      {
         title: 'Nail Feature Classifier',
         size: 'large',
         summary:
@@ -172,36 +202,6 @@ export const projects: Group<Project>[] = [
           'Trained a YOLOv11s detector on 67 Braille character classes, reaching 99.29% mAP@50, 87.17% mAP@50-95, 98.45% precision, and 98.01% recall on the validation set, and published the weights on Hugging Face.',
           'Integrated the Braille detection model with Flask to provide image-based Braille recognition and text conversion.',
           'Implemented bilingual text processing features, including line and sentence organization, Filipino/English spell checking, LLM-based error correction, missing-character detection, confidence scoring, and detailed reporting.',
-        ],
-      },
-      {
-        // Private repo, so no source link.
-        title: 'Visually Learn Anything',
-        summary: 'A Claude Code plugin that turns “how does X work?” into a short narrated explainer video.',
-        stack: ['TypeScript', 'Claude Code', 'Subagents', 'Remotion', 'ElevenLabs', 'Kokoro'],
-        dates: '2026',
-        built: [
-          'Makes a video with closed captions and a list of the sources every fact cites, through an eight-step agent workflow: learner check, web research, lesson plan, storyboard, validation, review, narration, and render.',
-          'Structures each lesson with evidence-based instructional design (Merrill’s First Principles of Instruction and Mayer’s multimedia principles), enforced by a validator before any narration is paid for.',
-          'Built a render-review loop: it renders sampled frames and measures the drawn geometry to lint overlaps and overflow, then a critic subagent rules each flag and returns JSON fixes, for at most two rounds; a second “mute test” subagent must explain the mechanism from the frames alone.',
-          'Cut the review’s image cost per frame by about 55% (half-resolution frames, and only the frames that change) after the first full run spent about 530k subagent tokens.',
-          'Caches each narrated sentence, so re-renders pay only for changed sentences, with a free local voice (Kokoro) when there is no ElevenLabs key.',
-          'Fits the video to the learner’s prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes.',
-        ],
-      },
-      {
-        // Private repo, so no source link. Keep the system's real name and school off the site.
-        title: 'Thesis Proposal Reviewer',
-        summary: 'Scores a thesis concept paper and says what to fix before it reaches the panel.',
-        stack: ['React', 'TypeScript', 'Express', 'SQLite', 'Ollama', 'Qwen 3.5 9B'],
-        dates: '2026',
-        built: [
-          'Reads a paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.',
-          'Built a five-stage local LLM pipeline: a quality gate, a title check against past theses, an idea check (the three closest past theses, judged by the model), scoring whose answer is checked and retried once if it is malformed, and a verdict.',
-          'Caught 13 of 13 known duplicates in testing, and verified about 80% of the model’s quotes against the paper’s text (59% as exact matches).',
-          'Tested the scores against real panel ratings, with pass rules set before testing and simple baselines to beat; a score calibration fitted on 23 rated papers got pass/fail right for 17 of 23 papers it was not fitted on, against 12 for always guessing the most common result.',
-          'Lets students brainstorm with three AI personas, and faculty review a paper beside the AI’s evaluation.',
-          'Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service, and is covered by 157 automated tests.',
         ],
       },
     ],
