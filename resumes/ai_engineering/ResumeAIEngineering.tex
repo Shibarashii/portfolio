@@ -194,10 +194,11 @@
 
       \resumeProjectHeading
         {\textbf{\href{https://github.com/khat001/DAMA-Filipino-Braille-Converter}{\underline{DAMA Braille Converter}}} $|$
-        \emph{Python, YOLO, Flask, OpenCV, LLM}}
+        \emph{Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq)}}
         {December 2025}
           \resumeItemListStart
-            \resumeItem{Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text using LLM-assisted processing.}
+            \resumeItem{Trained a YOLOv11s detector on 67 Braille classes (99.29\% mAP@50, 87.17\% mAP@50-95, 98.45\% precision, 98.01\% recall), published on Hugging Face, for an OCR system that detects Filipino and English Grade 1 Braille.}
+            \resumeItem{Converts detections to text with LLM post-correction through Llama 3.3 70B on the Groq API.}
           \resumeItemListEnd
 
     \resumeSubHeadingListEnd

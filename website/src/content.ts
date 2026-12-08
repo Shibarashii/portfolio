@@ -170,7 +170,7 @@ export const projects: Group<Project>[] = [
         title: 'DAMA Braille Converter',
         size: 'large',
         summary: 'Turns photos of Filipino and English Grade 1 Braille into plain text.',
-        stack: ['Python', 'YOLO', 'Flask', 'OpenCV', 'LLM'],
+        stack: ['Python', 'YOLOv11', 'Flask', 'OpenCV', 'Llama 3.3 (Groq)'],
         dates: 'Dec 2025',
         repo: 'https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter',
         image: {
@@ -181,7 +181,8 @@ export const projects: Group<Project>[] = [
           caption: 'Detected cells and the converted text',
         },
         built: [
-          'Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text using LLM-assisted processing.',
+          'Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text, with LLM post-correction through Llama 3.3 70B on the Groq API (or a local model through Ollama).',
+          'Trained a YOLOv11s detector on 67 Braille character classes, reaching 99.29% mAP@50, 87.17% mAP@50-95, 98.45% precision, and 98.01% recall on the validation set, and published the weights on Hugging Face.',
           'Integrated the Braille detection model with Flask to provide image-based Braille recognition and text conversion.',
           'Implemented bilingual text processing features, including line and sentence organization, Filipino/English spell checking, LLM-based error correction, missing-character detection, confidence scoring, and detailed reporting.',
         ],
