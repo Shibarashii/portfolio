@@ -59,9 +59,9 @@ These 9 are the full list, in this order. Facts come from each repo, checked on 
 | Web Applications | PC Flipper Toolkit | React, TypeScript, Django REST Framework, PostgreSQL | 2026 | [source](https://github.com/Shibarashii/pc-flipper-toolkit), [live](https://pc-flipper-toolkit.vercel.app) |
 | Web Applications | Thesis Proposal Reviewer | Private, unnamed (2026-11-26) | 2026 | None: private repo (see Open Questions) |
 | Web Applications | Hitboxd | Python, Django | 2026 | [source](https://github.com/Shibarashii/hitboxd) |
-| AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
-| AI & Machine Learning | DAMA Braille Converter | Python, YOLO, Flask, OpenCV, LLM | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
-| AI & Machine Learning | Visually Learn Anything | TypeScript, React, Remotion, Claude Code, ElevenLabs, Kokoro | 2026 | None: private repo |
+| AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, CNNs, ViT, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
+| AI & Machine Learning | DAMA Braille Converter | Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq) | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
+| AI & Machine Learning | Visually Learn Anything | TypeScript, Claude Code, Subagents, Zod, Remotion, ElevenLabs, Kokoro | 2026 | None: private repo |
 | Desktop Applications | Automated Barangay Clearance System | C#, .NET, Windows Forms, SQLite | Dec 2024 | [source](https://github.com/Shibarashii/automated-barangay-clearance-system) |
 | Desktop Applications | Task Management System | C#, .NET, Windows Forms, MySQL, SendGrid | Dec 2023 | [source](https://github.com/Shibarashii/task-management-system) |
 | Desktop Applications | Community Suggestion and Feedback System | C#, .NET, Windows Forms, MySQL | Dec 2023 | [source](https://github.com/Shibarashii/community-suggestion-and-feedback-system) |
@@ -259,7 +259,7 @@ Before the first **push** (the GitHub repo is already public, and nothing has be
 Before T3:
 2. **Thesis Proposal Reviewer is in a private repo.** Decided 2026-11-26: the site and this repo never name the real system or its school. The card lists the stack and has no source link. It does not say who it was built for (2026-11-26).
 3. **Hitboxd's README only says "Hello."** Anyone who follows the source link lands there. Default: list it, and Seanrei writes the README before launch.
-4. **DAMA:** the link is Seanrei's fork, as asked. The CV links the original repo. `braille_app/app.py` loads YOLOv11s, so the CV and the site say "YOLO" until Seanrei confirms.
+4. **DAMA:** the link is Seanrei's fork, as asked. The CV links the original repo. Resolved 2026-12-08: Seanrei trained the YOLOv11s model; its metrics come from `val/overall_metrics.csv` in the Hugging Face repo `shibarashii/filipino-braille-detection`.
 5. **Job title** for the top of the page. Decided 2026-11-22: "Computer Science graduate specializing in full-stack development and AI/ML", since Seanrei has no job yet.
 
 Before T9:

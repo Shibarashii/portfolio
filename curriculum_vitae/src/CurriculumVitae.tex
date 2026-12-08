@@ -215,9 +215,12 @@
         {2026}
           \resumeItemListStart
             \resumeItem{Scores a thesis concept paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.}
-            \resumeItem{Flags possible duplicates among past theses, from the moment the student types the title.}
+            \resumeItem{Built a five-stage local LLM pipeline: a quality gate, a title check (Jaccard similarity), an idea check (the three closest past theses by word overlap, judged by the model), scoring with JSON-schema-constrained output that is validated and retried once, and a verdict.}
+            \resumeItem{Caught 13 of 13 known duplicates in testing, and verified about 80\% of the model's quotes against the paper's text (59\% as exact matches).}
+            \resumeItem{Tested the scores against real panel ratings with rules set before testing (MAE, Pearson r, QWK, AUC, confidence intervals, and mean and paper-length baselines); a Tobit calibration trained on 23 rated papers got pass/fail right for 17 of 23 in leave-one-out tests, against 12 for the majority baseline.}
+            \resumeItem{Attempted QLoRA fine-tuning of Qwen with Unsloth on a free Colab T4 GPU; it ran out of GPU memory, so the app kept the calibrated base model.}
             \resumeItem{Lets students brainstorm with three AI personas, and faculty review a paper beside the AI's evaluation.}
-            \resumeItem{Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service.}
+            \resumeItem{Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service, and is covered by 157 automated tests.}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -234,20 +237,23 @@
 
       \resumeProjectHeading
         {\textbf{\href{https://github.com/Shibarashii/nail-feature-classifier}{\underline{Nail Feature Classifier}}} $|$
-        \emph{Python, PyTorch, Grad-CAM}}
+        \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
         {September 2025 -- November 2025}
           \resumeItemListStart
-            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers.''}
-            \resumeItem{Implemented configurable model factories and training strategies, including baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.}
-            \resumeItem{Built evaluation, model-comparison, Grad-CAM interpretability, and reproducibility tools to assess performance and visualize relevant nail-image features.}
+            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers,'' classifying 10 nail features from 7,258 dermatologist-verified images.}
+            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, and the SwinV2-T vision transformer) under four strategies: baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.}
+            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1-score on a held-out test set with ConvNeXt-Tiny and gradual unfreezing, up from a 74.92\% VGG-16 baseline.}
+            \resumeItem{Handled class imbalance with weighted cross-entropy loss, trained with AdamW, a ReduceLROnPlateau scheduler, and early stopping, and built configurable model factories to run every experiment from one codebase.}
+            \resumeItem{Built evaluation (precision, recall, F1-score, confusion matrices), Grad-CAM interpretability, and reproducibility tools; the thesis system calibrates predictions against the confusion matrix and feeds them into Bayesian inference to rank likely systemic diseases.}
           \resumeItemListEnd
 
       \resumeProjectHeading
         {\textbf{\href{https://github.com/khat001/DAMA-Filipino-Braille-Converter}{\underline{DAMA Braille Converter}}} $|$
-        \emph{Python, YOLO, Flask, OpenCV, LLM}}
+        \emph{Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq)}}
         {December 2025}
           \resumeItemListStart
-            \resumeItem{Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text using LLM-assisted processing.}
+            \resumeItem{Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text, with LLM post-correction through Llama 3.3 70B on the Groq API (or a local model through Ollama).}
+            \resumeItem{Trained a YOLOv11s detector on 67 Braille character classes, reaching 99.29\% mAP@50, 87.17\% mAP@50-95, 98.45\% precision, and 98.01\% recall on the validation set, and published the weights on Hugging Face.}
             \resumeItem{Integrated the Braille detection model with Flask to provide image-based Braille recognition and text conversion.}
             \resumeItem{Implemented bilingual text processing features, including line and sentence organization, Filipino/English spell checking, LLM-based error correction, missing-character detection, confidence scoring, and detailed reporting.}
           \resumeItemListEnd
@@ -255,13 +261,15 @@
       % Private repo, so no source link.
       \resumeProjectHeading
         {\textbf{Visually Learn Anything} $|$
-        \emph{TypeScript, React, Remotion, Claude Code, ElevenLabs, Kokoro}}
+        \emph{TypeScript, Claude Code, Subagents, Zod, Remotion, ElevenLabs, Kokoro}}
         {2026}
           \resumeItemListStart
-            \resumeItem{A Claude Code plugin that turns ``how does X work?'' into a short narrated explainer video, with closed captions and a list of the sources every fact cites.}
-            \resumeItem{Structures each lesson with evidence-based instructional design (Merrill's First Principles of Instruction and Mayer's multimedia principles), enforced by a validator before any narration is paid for.}
-            \resumeItem{Fits the video to the learner's prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes.}
-            \resumeItem{Renders animated diagrams, charts and code with Remotion, narrated by ElevenLabs or a free local voice (Kokoro).}
+            \resumeItem{A Claude Code plugin that turns ``how does X work?'' into a short narrated explainer video, with closed captions and a list of the sources every fact cites, through an eight-step agent workflow: learner check, web research, lesson plan, storyboard, validation, review, narration, and render.}
+            \resumeItem{Structures each lesson with evidence-based instructional design (Merrill's First Principles of Instruction and Mayer's multimedia principles), enforced with a Zod schema by a validator before any narration is paid for.}
+            \resumeItem{Built a render-review loop: it renders sampled frames and measures the drawn geometry to lint overlaps and overflow, then a critic subagent rules each flag and returns JSON fixes, for at most two rounds; a second ``mute test'' subagent must explain the mechanism from the frames alone.}
+            \resumeItem{Cut the review's image cost per frame by about 55\% (half-resolution frames, and only the frames that change) after the first full run spent about 530k subagent tokens.}
+            \resumeItem{Caches narration by a SHA-256 hash of each sentence and its neighbours, so re-renders pay only for changed sentences, with a free local voice (Kokoro) when there is no ElevenLabs key.}
+            \resumeItem{Fits the video to the learner's prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes; over 250 automated tests and 15 architecture decision records.}
           \resumeItemListEnd
 
       \resumeGroup{Desktop Applications}

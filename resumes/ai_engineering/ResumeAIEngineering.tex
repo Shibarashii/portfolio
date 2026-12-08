@@ -1,0 +1,230 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+% Keeps a heading on the same page as the first lines under it
+\usepackage{needspace}
+\usepackage{multicol}
+\raggedcolumns
+\setlength{\multicolsep}{0pt}
+\let\oldProjectHeading\resumeProjectHeading
+\renewcommand{\resumeProjectHeading}[2]{\needspace{4\baselineskip}\oldProjectHeading{#1}{#2}}
+
+% A small label that groups the entries under it, like the website's groups
+\newcommand{\resumeGroup}[1]{\item[]\hspace{-0.15in}\textbf{\small #1}\vspace{-4pt}}
+
+\begin{document}
+
+% One-page resume for AI engineering roles. A pick from
+% curriculum_vitae/src/CurriculumVitae.tex, which is the master record:
+% change the CV first, then copy the change here. Nothing here is new.
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Seanrei Ethan Valdeabella} \\ \vspace{1pt}
+    \small \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}} $|$
+    \href{https://linkedin.com/in/seanrei-valdeabella/}{\underline{linkedin.com/in/seanrei-valdeabella}} $|$
+    \href{https://github.com/Shibarashii}{\underline{github.com/Shibarashii}} $|$
+    \href{https://shibarashii.me/}{\underline{shibarashii.me}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Laguna State Polytechnic University}{Santa Cruz, Laguna, Philippines}
+      {Bachelor of Science in Computer Science, Major in Intelligent Systems, GPA: 1.38}{July 2026}
+      \resumeItemListStart
+        \resumeItem{Best in Thesis; 2026 Intercollegiate Student Research Congress Participant; DOST Scholar (2022 -- 2026)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Back-End Developer Intern}{January 2026 -- April 2026}
+      {Department of Science and Technology}{Remote, based in Taguig City, Philippines}
+      \resumeItemListStart
+        \resumeItem{Developed microservices and REST APIs in TypeScript and Node.js, with Apache Kafka for asynchronous messaging.}
+        \resumeItem{Implemented user stories across backend services, translating requirements into features.}
+        \resumeItem{Created comprehensive unit tests with Jest, and conducted code reviews focused on maintainability and performance.}
+        \resumeItem{Ran knowledge-transfer sessions on backend systems for peers and new team members.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      % Private repo, so no source link.
+      \resumeProjectHeading
+        {\textbf{Visually Learn Anything} $|$
+        \emph{TypeScript, Claude Code, Subagents, Zod, Remotion, ElevenLabs}}
+        {2026}
+          \resumeItemListStart
+            \resumeItem{Built a Claude Code plugin whose eight-step agent workflow turns ``how does X work?'' into a narrated, captioned explainer video from web research, citing a source for every fact.}
+            \resumeItem{Designed a render-review loop: measured geometry lints each frame, a critic subagent rules each flag and returns JSON fixes (two rounds at most), and a ``mute test'' subagent must explain the topic from frames alone; cut image cost per frame by about 55\%.}
+            \resumeItem{Gated paid narration behind a Zod schema and an instructional-design validator (Merrill, Mayer), cached narration by SHA-256 hash, and covered it with 250+ tests.}
+          \resumeItemListEnd
+
+      % Private repo, so no source link. Keep the system's real name and school off the resume.
+      \resumeProjectHeading
+        {\textbf{Thesis Proposal Reviewer} $|$
+        \emph{React, TypeScript, Express, SQLite, Ollama, Qwen 3.5 9B}}
+        {2026}
+          \resumeItemListStart
+            \resumeItem{Built a five-stage local LLM pipeline (Qwen 3.5 9B through Ollama): quality gate, Jaccard title check, LLM idea check, JSON-schema-constrained scoring with validation and retry, and verdict.}
+            \resumeItem{Caught 13 of 13 known duplicates and verified about 80\% of the model's quotes in the source paper; no student paper leaves the machine.}
+            \resumeItem{Evaluated scores against real panel ratings (MAE, Pearson r, QWK, AUC, baselines); a Tobit calibration got pass/fail right for 17 of 23 papers (leave-one-out), against 12 for the majority baseline.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/Shibarashii/nail-feature-classifier}{\underline{Nail Feature Classifier}}} $|$
+        \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
+        {September 2025 -- November 2025}
+          \resumeItemListStart
+            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, SwinV2-T vision transformer) on 7,258 dermatologist-verified images of 10 nail features; the thesis won Best in Thesis.}
+            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1 with ConvNeXt-Tiny and gradual layer unfreezing, up from a 74.92\% VGG-16 baseline; handled class imbalance with weighted cross-entropy, AdamW, and early stopping.}
+            \resumeItem{Built evaluation (precision, recall, F1, confusion matrices) and Grad-CAM interpretability tools; predictions feed a Bayesian inference engine that ranks likely systemic diseases.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/khat001/DAMA-Filipino-Braille-Converter}{\underline{DAMA Braille Converter}}} $|$
+        \emph{Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq)}}
+        {December 2025}
+          \resumeItemListStart
+            \resumeItem{Trained a YOLOv11s detector on 67 Braille classes (99.29\% mAP@50, 87.17\% mAP@50-95, 98.45\% precision, 98.01\% recall), published on Hugging Face, for an OCR system that detects Filipino and English Grade 1 Braille.}
+            \resumeItem{Converts detections to text with LLM post-correction through Llama 3.3 70B on the Groq API.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications and Certificates}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Certifications}{: ITS Software Development (Certiport); TOPCIT Level 2; Civil Service Professional Eligibility} \\
+     \textbf{Certificates}{: Google AI Essentials; Google Prompting Essentials; Google Cloud Intro to LLMs; Meta Full Stack}
+    }}
+ \end{itemize}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AI and Machine Learning}{: PyTorch, scikit-learn, pandas, NumPy, Ollama, Claude Code, Google Colab} \\
+     \textbf{Web and Data}{: Node.js, Express.js, Django, Kafka, React, PostgreSQL, SQLite, Docker, Vercel, Render} \\
+     \textbf{Languages and Tools}{: Python, TypeScript, JavaScript, C\#, SQL, Jest, Git, Postman, Linux}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
