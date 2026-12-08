@@ -9,6 +9,7 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 - `certifications/<Name>/`: industry certifications (ITS Software Development). Score reports hold personal details, so they are gitignored and never published (decided 2026-11-22).
 - `accomplishments/`: awards, OJT, research congress, TOPCIT and similar.
 - `website/`: the website. React + Vite (see "Website" below).
+- `records/`: local only and gitignored, never pushed (added 2026-12-08). `records/contact.tex` holds Seanrei's phone number as one line, `\def\phone{...}`. Private details go here, not in the repo.
 
 ## Conventions
 - The CV is the master record of Seanrei's skills, experience and accomplishments (decided 2026-11-28). The website and any future one-page resumes are drawn from it, so a change goes into `CurriculumVitae.tex` first, then the site. A resume is a short pick from the CV, never a separate source.
@@ -21,6 +22,7 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 ## Commands
 - Build the CV: `cd curriculum_vitae/src && latexmk -pdf CurriculumVitae.tex` (pdflatex, TeX Live).
 - Build a resume the same way from its folder, e.g. `cd resumes/ai_engineering && latexmk -pdf ResumeAIEngineering.tex`. Keep each resume to one page.
+- Build a copy with the phone number in the header: `scripts/build_private.sh resumes/ai_engineering/ResumeAIEngineering.tex` (or the CV's `.tex`). It reads `records/contact.tex` and writes `<Name>-private.pdf` beside the source, which is gitignored. The normal build never shows the number, so the committed PDFs stay without it.
 - Clean the CV build files: `latexmk -c`. Build output other than the PDF is gitignored.
 
 ## Website
@@ -43,5 +45,6 @@ Do this before changing anything in the Figma file, so new work matches what is 
 
 ## Boundaries
 - The CV holds personal contact details. Never send its contents, or the PDFs, to outside services unless asked.
+- Never commit, push or publish anything from `records/` or any `*-private.pdf`.
 - Never commit secrets or `.env` files.
 - Ask before adding a dependency to the website.

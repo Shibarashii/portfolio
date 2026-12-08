@@ -11,3 +11,8 @@ certifications/**/*Score Report*.pdf
 
 .env*
 node_modules/
+
+# Local-only records (phone number and other private details) and the
+# private resume builds made from them. Never pushed.
+/records/
+*-private.pdf
