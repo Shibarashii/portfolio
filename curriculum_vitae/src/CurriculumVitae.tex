@@ -220,6 +220,29 @@
 
       \resumeGroup{AI and Machine Learning}
 
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/Shibarashii/nail-feature-classifier}{\underline{Nail Feature Classifier}}} $|$
+        \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
+        {September 2025 -- November 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers,'' classifying 10 nail features from 7,258 dermatologist-verified images.}
+            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, and the SwinV2-T vision transformer) under four strategies: baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.}
+            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1-score on a held-out test set with ConvNeXt-Tiny and gradual unfreezing, up from a 74.92\% VGG-16 baseline.}
+            \resumeItem{Handled class imbalance with weighted cross-entropy loss, trained with AdamW, a ReduceLROnPlateau scheduler, and early stopping, and built configurable model factories to run every experiment from one codebase.}
+            \resumeItem{Built evaluation (precision, recall, F1-score, confusion matrices), Grad-CAM interpretability, and reproducibility tools; the thesis system calibrates predictions against the confusion matrix and feeds them into Bayesian inference to rank likely systemic diseases.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/khat001/DAMA-Filipino-Braille-Converter}{\underline{DAMA Braille Converter}}} $|$
+        \emph{Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq)}}
+        {December 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text, with LLM post-correction through Llama 3.3 70B on the Groq API (or a local model through Ollama).}
+            \resumeItem{Trained a YOLOv11s detector on 67 Braille character classes, reaching 99.29\% mAP@50, 87.17\% mAP@50-95, 98.45\% precision, and 98.01\% recall on the validation set, and published the weights on Hugging Face.}
+            \resumeItem{Integrated the Braille detection model with Flask to provide image-based Braille recognition and text conversion.}
+            \resumeItem{Implemented bilingual text processing features, including line and sentence organization, Filipino/English spell checking, LLM-based error correction, missing-character detection, confidence scoring, and detailed reporting.}
+          \resumeItemListEnd
+
       % Private repo, so no source link.
       \resumeProjectHeading
         {\textbf{Visually Learn Anything} $|$
@@ -246,29 +269,6 @@
             \resumeItem{Tested the scores against real panel ratings, with pass rules set before testing and simple baselines to beat; a score calibration fitted on 23 rated papers got pass/fail right for 17 of 23 papers it was not fitted on, against 12 for always guessing the most common result.}
             \resumeItem{Lets students brainstorm with three AI personas, and faculty review a paper beside the AI's evaluation.}
             \resumeItem{Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service, and is covered by 157 automated tests.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-        {\textbf{\href{https://github.com/Shibarashii/nail-feature-classifier}{\underline{Nail Feature Classifier}}} $|$
-        \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
-        {September 2025 -- November 2025}
-          \resumeItemListStart
-            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers,'' classifying 10 nail features from 7,258 dermatologist-verified images.}
-            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, and the SwinV2-T vision transformer) under four strategies: baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.}
-            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1-score on a held-out test set with ConvNeXt-Tiny and gradual unfreezing, up from a 74.92\% VGG-16 baseline.}
-            \resumeItem{Handled class imbalance with weighted cross-entropy loss, trained with AdamW, a ReduceLROnPlateau scheduler, and early stopping, and built configurable model factories to run every experiment from one codebase.}
-            \resumeItem{Built evaluation (precision, recall, F1-score, confusion matrices), Grad-CAM interpretability, and reproducibility tools; the thesis system calibrates predictions against the confusion matrix and feeds them into Bayesian inference to rank likely systemic diseases.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-        {\textbf{\href{https://github.com/khat001/DAMA-Filipino-Braille-Converter}{\underline{DAMA Braille Converter}}} $|$
-        \emph{Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq)}}
-        {December 2025}
-          \resumeItemListStart
-            \resumeItem{Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text, with LLM post-correction through Llama 3.3 70B on the Groq API (or a local model through Ollama).}
-            \resumeItem{Trained a YOLOv11s detector on 67 Braille character classes, reaching 99.29\% mAP@50, 87.17\% mAP@50-95, 98.45\% precision, and 98.01\% recall on the validation set, and published the weights on Hugging Face.}
-            \resumeItem{Integrated the Braille detection model with Flask to provide image-based Braille recognition and text conversion.}
-            \resumeItem{Implemented bilingual text processing features, including line and sentence organization, Filipino/English spell checking, LLM-based error correction, missing-character detection, confidence scoring, and detailed reporting.}
           \resumeItemListEnd
 
       \resumeGroup{Desktop Applications}
