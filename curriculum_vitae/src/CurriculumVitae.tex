@@ -234,12 +234,14 @@
 
       \resumeProjectHeading
         {\textbf{\href{https://github.com/Shibarashii/nail-feature-classifier}{\underline{Nail Feature Classifier}}} $|$
-        \emph{Python, PyTorch, Grad-CAM}}
+        \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
         {September 2025 -- November 2025}
           \resumeItemListStart
-            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers.''}
-            \resumeItem{Implemented configurable model factories and training strategies, including baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.}
-            \resumeItem{Built evaluation, model-comparison, Grad-CAM interpretability, and reproducibility tools to assess performance and visualize relevant nail-image features.}
+            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers,'' classifying 10 nail features from 7,258 dermatologist-verified images.}
+            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, and the SwinV2-T vision transformer) under four strategies: baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.}
+            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1-score on a held-out test set with ConvNeXt-Tiny and gradual unfreezing, up from a 74.92\% VGG-16 baseline.}
+            \resumeItem{Handled class imbalance with weighted cross-entropy loss, trained with AdamW, a ReduceLROnPlateau scheduler, and early stopping, and built configurable model factories to run every experiment from one codebase.}
+            \resumeItem{Built evaluation (precision, recall, F1-score, confusion matrices), Grad-CAM interpretability, and reproducibility tools; the thesis system calibrates predictions against the confusion matrix and feeds them into Bayesian inference to rank likely systemic diseases.}
           \resumeItemListEnd
 
       \resumeProjectHeading

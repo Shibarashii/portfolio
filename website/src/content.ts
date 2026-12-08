@@ -148,8 +148,8 @@ export const projects: Group<Project>[] = [
         title: 'Nail Feature Classifier',
         size: 'large',
         summary:
-          'Deep learning image classification of nail features, built for the thesis “Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers.”',
-        stack: ['Python', 'PyTorch', 'Grad-CAM'],
+          'Deep learning image classification of 10 nail features from 7,258 dermatologist-verified images, built for the thesis “Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers.”',
+        stack: ['Python', 'PyTorch', 'CNNs', 'ViT', 'Grad-CAM'],
         dates: 'Sep to Nov 2025',
         repo: 'https://github.com/Shibarashii/nail-feature-classifier',
         image: {
@@ -160,8 +160,10 @@ export const projects: Group<Project>[] = [
           caption: 'Where the model looks (illustration)',
         },
         built: [
-          'Implemented configurable model factories and training strategies, including baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.',
-          'Built evaluation, model-comparison, Grad-CAM interpretability, and reproducibility tools to assess performance and visualize relevant nail-image features.',
+          'Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, and the SwinV2-T vision transformer) under four strategies: baseline, from-scratch, full fine-tuning, and gradual layer unfreezing.',
+          'Reached 88.93% accuracy and 88.52% F1-score on a held-out test set with ConvNeXt-Tiny and gradual unfreezing, up from a 74.92% VGG-16 baseline.',
+          'Handled class imbalance with weighted cross-entropy loss, trained with AdamW, a ReduceLROnPlateau scheduler, and early stopping, and built configurable model factories to run every experiment from one codebase.',
+          'Built evaluation (precision, recall, F1-score, confusion matrices), Grad-CAM interpretability, and reproducibility tools; the thesis system calibrates predictions against the confusion matrix and feeds them into Bayesian inference to rank likely systemic diseases.',
         ],
       },
       {

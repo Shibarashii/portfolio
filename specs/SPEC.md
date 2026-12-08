@@ -59,7 +59,7 @@ These 9 are the full list, in this order. Facts come from each repo, checked on 
 | Web Applications | PC Flipper Toolkit | React, TypeScript, Django REST Framework, PostgreSQL | 2026 | [source](https://github.com/Shibarashii/pc-flipper-toolkit), [live](https://pc-flipper-toolkit.vercel.app) |
 | Web Applications | Thesis Proposal Reviewer | Private, unnamed (2026-11-26) | 2026 | None: private repo (see Open Questions) |
 | Web Applications | Hitboxd | Python, Django | 2026 | [source](https://github.com/Shibarashii/hitboxd) |
-| AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
+| AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, CNNs, ViT, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
 | AI & Machine Learning | DAMA Braille Converter | Python, YOLO, Flask, OpenCV, LLM | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
 | AI & Machine Learning | Visually Learn Anything | TypeScript, React, Remotion, Claude Code, ElevenLabs, Kokoro | 2026 | None: private repo |
 | Desktop Applications | Automated Barangay Clearance System | C#, .NET, Windows Forms, SQLite | Dec 2024 | [source](https://github.com/Shibarashii/automated-barangay-clearance-system) |

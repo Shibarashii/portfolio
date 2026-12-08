@@ -150,9 +150,8 @@
       {Back-End Developer Intern}{January 2026 -- April 2026}
       {Department of Science and Technology}{Remote, based in Taguig City, Philippines}
       \resumeItemListStart
-        \resumeItem{Developed and maintained microservices and REST APIs using TypeScript and Node.js.}
+        \resumeItem{Developed and maintained microservices and REST APIs using TypeScript and Node.js, with Apache Kafka for asynchronous communication between them.}
         \resumeItem{Implemented user stories across backend services, translating requirements into features.}
-        \resumeItem{Integrated Apache Kafka to support reliable asynchronous communication between microservices.}
         \resumeItem{Created comprehensive unit tests with Jest, and conducted code reviews focused on maintainability and performance.}
         \resumeItem{Facilitated knowledge-transfer sessions for peers and new team members on backend systems and development practices.}
       \resumeItemListEnd
@@ -180,17 +179,17 @@
         {2026}
           \resumeItemListStart
             \resumeItem{Scores a thesis concept paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.}
-            \resumeItem{Flags possible duplicates among past theses, from the moment the student types the title.}
-            \resumeItem{Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service.}
+            \resumeItem{Flags possible duplicates among past theses as the title is typed, and runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service.}
           \resumeItemListEnd
 
       \resumeProjectHeading
         {\textbf{\href{https://github.com/Shibarashii/nail-feature-classifier}{\underline{Nail Feature Classifier}}} $|$
-        \emph{Python, PyTorch, Grad-CAM}}
+        \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
         {September 2025 -- November 2025}
           \resumeItemListStart
-            \resumeItem{Developed a deep learning image-classification pipeline for the thesis ``Probabilistic Detection of Systemic Diseases Using Deep Learning on Fingernail Biomarkers.''}
-            \resumeItem{Implemented training strategies (baseline, from-scratch, full fine-tuning, gradual layer unfreezing) and built evaluation, model-comparison, Grad-CAM interpretability, and reproducibility tools.}
+            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, SwinV2-T vision transformer) on 7,258 dermatologist-verified images of 10 nail features; the thesis won Best in Thesis.}
+            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1 with ConvNeXt-Tiny and gradual layer unfreezing, up from a 74.92\% VGG-16 baseline; handled class imbalance with weighted cross-entropy, AdamW, and early stopping.}
+            \resumeItem{Built evaluation (precision, recall, F1, confusion matrices) and Grad-CAM interpretability tools; predictions feed a Bayesian inference engine that ranks likely systemic diseases.}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -201,14 +200,6 @@
             \resumeItem{Developed a YOLO-based OCR system that detects Filipino and English Grade 1 Braille characters and converts them into structured text using LLM-assisted processing.}
           \resumeItemListEnd
 
-      \resumeProjectHeading
-        {\textbf{\href{https://github.com/Shibarashii/pc-flipper-toolkit}{\underline{PC Flipper Toolkit}}} $|$
-        \emph{React, TypeScript, Django REST Framework, PostgreSQL} $|$
-        \href{https://pc-flipper-toolkit.vercel.app}{\underline{pc-flipper-toolkit.vercel.app}}}
-        {2026}
-          \resumeItemListStart
-            \resumeItem{Tracks each PC build from planning to sold, with profit and margin; runs on Vercel, Render and Neon, with a demo that needs no sign-up.}
-          \resumeItemListEnd
     \resumeSubHeadingListEnd
 
 
