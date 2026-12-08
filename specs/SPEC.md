@@ -61,7 +61,7 @@ These 9 are the full list, in this order. Facts come from each repo, checked on 
 | Web Applications | Hitboxd | Python, Django | 2026 | [source](https://github.com/Shibarashii/hitboxd) |
 | AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, CNNs, ViT, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
 | AI & Machine Learning | DAMA Braille Converter | Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq) | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
-| AI & Machine Learning | Visually Learn Anything | TypeScript, React, Remotion, Claude Code, ElevenLabs, Kokoro | 2026 | None: private repo |
+| AI & Machine Learning | Visually Learn Anything | TypeScript, Claude Code, Subagents, Zod, Remotion, ElevenLabs, Kokoro | 2026 | None: private repo |
 | Desktop Applications | Automated Barangay Clearance System | C#, .NET, Windows Forms, SQLite | Dec 2024 | [source](https://github.com/Shibarashii/automated-barangay-clearance-system) |
 | Desktop Applications | Task Management System | C#, .NET, Windows Forms, MySQL, SendGrid | Dec 2023 | [source](https://github.com/Shibarashii/task-management-system) |
 | Desktop Applications | Community Suggestion and Feedback System | C#, .NET, Windows Forms, MySQL | Dec 2023 | [source](https://github.com/Shibarashii/community-suggestion-and-feedback-system) |

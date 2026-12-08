@@ -138,7 +138,6 @@
       {Bachelor of Science in Computer Science, Major in Intelligent Systems, GPA: 1.38}{July 2026}
       \resumeItemListStart
         \resumeItem{Best in Thesis; 2026 Intercollegiate Student Research Congress Participant; DOST Scholar (2022 -- 2026)}
-        \resumeItem{Thesis Project Manager and Model Developer (three-person team); Software Engineering Team Leader and Lead Developer}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -150,10 +149,10 @@
       {Back-End Developer Intern}{January 2026 -- April 2026}
       {Department of Science and Technology}{Remote, based in Taguig City, Philippines}
       \resumeItemListStart
-        \resumeItem{Developed and maintained microservices and REST APIs using TypeScript and Node.js, with Apache Kafka for asynchronous communication between them.}
+        \resumeItem{Developed microservices and REST APIs in TypeScript and Node.js, with Apache Kafka for asynchronous messaging.}
         \resumeItem{Implemented user stories across backend services, translating requirements into features.}
         \resumeItem{Created comprehensive unit tests with Jest, and conducted code reviews focused on maintainability and performance.}
-        \resumeItem{Facilitated knowledge-transfer sessions for peers and new team members on backend systems and development practices.}
+        \resumeItem{Ran knowledge-transfer sessions on backend systems for peers and new team members.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -165,11 +164,12 @@
       % Private repo, so no source link.
       \resumeProjectHeading
         {\textbf{Visually Learn Anything} $|$
-        \emph{TypeScript, React, Remotion, Claude Code, ElevenLabs, Kokoro}}
+        \emph{TypeScript, Claude Code, Subagents, Zod, Remotion, ElevenLabs}}
         {2026}
           \resumeItemListStart
-            \resumeItem{A Claude Code plugin that turns ``how does X work?'' into a short narrated explainer video, with closed captions and a list of the sources every fact cites.}
-            \resumeItem{Structures each lesson with evidence-based instructional design (Merrill's First Principles of Instruction and Mayer's multimedia principles), enforced by a validator before any narration is paid for.}
+            \resumeItem{Built a Claude Code plugin whose eight-step agent workflow turns ``how does X work?'' into a narrated, captioned explainer video from web research, citing a source for every fact.}
+            \resumeItem{Designed a render-review loop: measured geometry lints each frame, a critic subagent rules each flag and returns JSON fixes (two rounds at most), and a ``mute test'' subagent must explain the topic from frames alone; cut image cost per frame by about 55\%.}
+            \resumeItem{Gated paid narration behind a Zod schema and an instructional-design validator (Merrill, Mayer), cached narration by SHA-256 hash, and covered it with 250+ tests.}
           \resumeItemListEnd
 
       % Private repo, so no source link. Keep the system's real name and school off the resume.
@@ -178,8 +178,9 @@
         \emph{React, TypeScript, Express, SQLite, Ollama, Qwen 3.5 9B}}
         {2026}
           \resumeItemListStart
-            \resumeItem{Scores a thesis concept paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.}
-            \resumeItem{Flags possible duplicates among past theses as the title is typed, and runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service.}
+            \resumeItem{Built a five-stage local LLM pipeline (Qwen 3.5 9B through Ollama): quality gate, Jaccard title check, LLM idea check, JSON-schema-constrained scoring with validation and retry, and verdict.}
+            \resumeItem{Caught 13 of 13 known duplicates and verified about 80\% of the model's quotes in the source paper; no student paper leaves the machine.}
+            \resumeItem{Evaluated scores against real panel ratings (MAE, Pearson r, QWK, AUC, baselines); a Tobit calibration got pass/fail right for 17 of 23 papers (leave-one-out), against 12 for the majority baseline.}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -209,7 +210,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Certifications}{: ITS Software Development (Certiport); TOPCIT Level 2; Civil Service Professional Eligibility} \\
-     \textbf{Certificates}{: Google AI Essentials; Google Prompting Essentials; Google Cloud Intro to Generative AI and to LLMs; Meta Full Stack}
+     \textbf{Certificates}{: Google AI Essentials; Google Prompting Essentials; Google Cloud Intro to LLMs; Meta Full Stack}
     }}
  \end{itemize}
 
@@ -219,8 +220,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{AI and Machine Learning}{: PyTorch, scikit-learn, pandas, NumPy, Ollama, Claude Code, Google Colab} \\
-     \textbf{Web}{: Node.js, Express.js, Django, Kafka, .NET, React, Vite, Tailwind CSS} \\
-     \textbf{Databases and Deployment}{: PostgreSQL, MySQL, SQLite, Neon, Docker, Vercel, Render} \\
+     \textbf{Web and Data}{: Node.js, Express.js, Django, Kafka, React, PostgreSQL, SQLite, Docker, Vercel, Render} \\
      \textbf{Languages and Tools}{: Python, TypeScript, JavaScript, C\#, SQL, Jest, Git, Postman, Linux}
     }}
  \end{itemize}
