@@ -57,11 +57,11 @@ These 9 are the full list, in this order. Facts come from each repo, checked on 
 | Subsection | Project | Stack | Dates | Links |
 |---|---|---|---|---|
 | Web Applications | PC Flipper Toolkit | React, TypeScript, Django REST Framework, PostgreSQL | 2026 | [source](https://github.com/Shibarashii/pc-flipper-toolkit), [live](https://pc-flipper-toolkit.vercel.app) |
-| Web Applications | Thesis Proposal Reviewer | Private, unnamed (2026-11-26) | 2026 | None: private repo (see Open Questions) |
 | Web Applications | Hitboxd | Python, Django | 2026 | [source](https://github.com/Shibarashii/hitboxd) |
 | AI & Machine Learning | Nail Feature Classifier | Python, PyTorch, CNNs, ViT, Grad-CAM | Sep to Nov 2025 | [source](https://github.com/Shibarashii/nail-feature-classifier) |
 | AI & Machine Learning | DAMA Braille Converter | Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq) | Dec 2025 | [source](https://github.com/Shibarashii/DAMA-Filipino-Braille-Converter) |
-| AI & Machine Learning | Visually Learn Anything | TypeScript, Claude Code, Subagents, Zod, Remotion, ElevenLabs, Kokoro | 2026 | None: private repo |
+| AI & Machine Learning | Visually Learn Anything | TypeScript, Claude Code, Subagents, Remotion, ElevenLabs, Kokoro | 2026 | None: private repo |
+| AI & Machine Learning | Thesis Proposal Reviewer | Private, unnamed (2026-11-26) | 2026 | None: private repo (see Open Questions) |
 | Desktop Applications | Automated Barangay Clearance System | C#, .NET, Windows Forms, SQLite | Dec 2024 | [source](https://github.com/Shibarashii/automated-barangay-clearance-system) |
 | Desktop Applications | Task Management System | C#, .NET, Windows Forms, MySQL, SendGrid | Dec 2023 | [source](https://github.com/Shibarashii/task-management-system) |
 | Desktop Applications | Community Suggestion and Feedback System | C#, .NET, Windows Forms, MySQL | Dec 2023 | [source](https://github.com/Shibarashii/community-suggestion-and-feedback-system) |
@@ -154,8 +154,8 @@ export type Role = { role: string; org: string; start: string; end?: string; bul
 export type Credential = { title: string; issuer: string; date?: string; pdf?: string; cover?: string }  // a card with a pdf or cover, else a line
 
 export const projects: Group<Project>[] = [
-  { heading: 'Web Applications', items: [/* PC Flipper Toolkit, Thesis Proposal Reviewer, Hitboxd */] },
-  { heading: 'Machine Learning', items: [/* Nail Feature Classifier, DAMA Braille Converter */] },
+  { heading: 'Web Applications', items: [/* PC Flipper Toolkit, Hitboxd */] },
+  { heading: 'Machine Learning', items: [/* Nail Feature Classifier, DAMA Braille Converter, Visually Learn Anything, Thesis Proposal Reviewer */] },
   { heading: 'Desktop Applications', items: [/* Barangay Clearance, Task Management, Community Feedback */] },
   { heading: 'Hardware & Homelab', items: [] },
 ]

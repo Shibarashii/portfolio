@@ -115,22 +115,6 @@ export const projects: Group<Project>[] = [
         ],
       },
       {
-        // Private repo, so no source link. Keep the system's real name and school off the site.
-        title: 'Thesis Proposal Reviewer',
-        summary: 'Scores a thesis concept paper and says what to fix before it reaches the panel.',
-        stack: ['React', 'TypeScript', 'Express', 'SQLite', 'Ollama', 'Qwen 3.5 9B'],
-        dates: '2026',
-        built: [
-          'Reads a paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.',
-          'Built a five-stage local LLM pipeline: a quality gate, a title check (Jaccard similarity), an idea check (the three closest past theses by word overlap, judged by the model), scoring with JSON-schema-constrained output that is validated and retried once, and a verdict.',
-          'Caught 13 of 13 known duplicates in testing, and verified about 80% of the model’s quotes against the paper’s text (59% as exact matches).',
-          'Tested the scores against real panel ratings with rules set before testing (MAE, Pearson r, QWK, AUC, confidence intervals, and mean and paper-length baselines); a Tobit calibration trained on 23 rated papers got pass/fail right for 17 of 23 in leave-one-out tests, against 12 for the majority baseline.',
-          'Attempted QLoRA fine-tuning of Qwen with Unsloth on a free Colab T4 GPU; it ran out of GPU memory, so the app kept the calibrated base model.',
-          'Lets students brainstorm with three AI personas, and faculty review a paper beside the AI’s evaluation.',
-          'Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service, and is covered by 157 automated tests.',
-        ],
-      },
-      {
         title: 'Hitboxd',
         summary: 'Letterboxd, but for games.',
         stack: ['Python', 'Django'],
@@ -194,15 +178,30 @@ export const projects: Group<Project>[] = [
         // Private repo, so no source link.
         title: 'Visually Learn Anything',
         summary: 'A Claude Code plugin that turns “how does X work?” into a short narrated explainer video.',
-        stack: ['TypeScript', 'Claude Code', 'Subagents', 'Zod', 'Remotion', 'ElevenLabs', 'Kokoro'],
+        stack: ['TypeScript', 'Claude Code', 'Subagents', 'Remotion', 'ElevenLabs', 'Kokoro'],
         dates: '2026',
         built: [
           'Makes a video with closed captions and a list of the sources every fact cites, through an eight-step agent workflow: learner check, web research, lesson plan, storyboard, validation, review, narration, and render.',
-          'Structures each lesson with evidence-based instructional design (Merrill’s First Principles of Instruction and Mayer’s multimedia principles), enforced with a Zod schema by a validator before any narration is paid for.',
+          'Structures each lesson with evidence-based instructional design (Merrill’s First Principles of Instruction and Mayer’s multimedia principles), enforced by a validator before any narration is paid for.',
           'Built a render-review loop: it renders sampled frames and measures the drawn geometry to lint overlaps and overflow, then a critic subagent rules each flag and returns JSON fixes, for at most two rounds; a second “mute test” subagent must explain the mechanism from the frames alone.',
           'Cut the review’s image cost per frame by about 55% (half-resolution frames, and only the frames that change) after the first full run spent about 530k subagent tokens.',
           'Caches narration by a SHA-256 hash of each sentence and its neighbours, so re-renders pay only for changed sentences, with a free local voice (Kokoro) when there is no ElevenLabs key.',
-          'Fits the video to the learner’s prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes; over 250 automated tests and 15 architecture decision records.',
+          'Fits the video to the learner’s prior knowledge and goal, and builds whole courses of overview videos, deep dives, readings and self-marking quizzes.',
+        ],
+      },
+      {
+        // Private repo, so no source link. Keep the system's real name and school off the site.
+        title: 'Thesis Proposal Reviewer',
+        summary: 'Scores a thesis concept paper and says what to fix before it reaches the panel.',
+        stack: ['React', 'TypeScript', 'Express', 'SQLite', 'Ollama', 'Qwen 3.5 9B'],
+        dates: '2026',
+        built: [
+          'Reads a paper the way a panelist would: an estimated score out of 100, a verdict, weaknesses quoted from the paper, and an improvement plan.',
+          'Built a five-stage local LLM pipeline: a quality gate, a title check (Jaccard similarity), an idea check (the three closest past theses by word overlap, judged by the model), scoring with JSON-schema-constrained output that is validated and retried once, and a verdict.',
+          'Caught 13 of 13 known duplicates in testing, and verified about 80% of the model’s quotes against the paper’s text (59% as exact matches).',
+          'Tested the scores against real panel ratings with rules set before testing (MAE, Pearson r, QWK, AUC, confidence intervals, and mean and paper-length baselines); a Tobit calibration trained on 23 rated papers got pass/fail right for 17 of 23 in leave-one-out tests, against 12 for the majority baseline.',
+          'Lets students brainstorm with three AI personas, and faculty review a paper beside the AI’s evaluation.',
+          'Runs Qwen 3.5 9B locally through Ollama, so no student paper is sent to an online AI service, and is covered by 157 automated tests.',
         ],
       },
     ],
