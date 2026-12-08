@@ -182,7 +182,7 @@ export const projects: Group<Project>[] = [
         dates: '2026',
         built: [
           'Makes a video with closed captions and a list of the sources every fact cites, through an eight-step agent workflow: learner check, web research, lesson plan, storyboard, validation, review, narration, and render.',
-          'Structures each lesson with evidence-based instructional design (Merrill’s First Principles of Instruction and Mayer’s multimedia principles), enforced by a validator before any narration is paid for.',
+          'Structures each lesson with evidence-based instructional design (Merrill’s First Principles of Instruction and Mayer’s multimedia principles), checked by a validator.',
           'Built a render-review loop: it renders sampled frames and measures the drawn geometry to lint overlaps and overflow, then a critic subagent rules each flag and returns JSON fixes, for at most two rounds; a second “mute test” subagent must explain the mechanism from the frames alone.',
           'Cut the review’s image cost per frame by about 55% (half-resolution frames, and only the frames that change) after the first full run spent about 530k subagent tokens.',
           'Caches each narrated sentence, so re-renders pay only for changed sentences, with a free local voice (Kokoro) when there is no ElevenLabs key.',
