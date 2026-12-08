@@ -15,6 +15,7 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 - Certificate files are named `YYYY-MM-DD. Issuer Title.pdf`, where the date is the completion date. The website should parse its listings from these names, not from a hand-kept copy.
 - Folder names are `snake_case`. File names are left human-readable.
 - Agent-written markdown (intents, specs, plans, ADRs) goes in `specs/`, never `docs/`. When a skill says `docs/...`, use `specs/...` instead (e.g. `docs/intent/x.md` becomes `specs/intent/x.md`). This also applies to `tasks/`: the plan is `specs/plan.md` and the task list is `specs/todo.md`.
+- Commit messages, pull request descriptions and GitHub comments never link to a Claude session: no `Claude-Session:` lines and no `claude.ai/code/session` URLs, in this repo or any of Seanrei's others (decided 2026-12-08).
 - PDFs are the source of truth. Don't rename or move them without asking, because the website and outside links may point at them.
 
 ## Commands
