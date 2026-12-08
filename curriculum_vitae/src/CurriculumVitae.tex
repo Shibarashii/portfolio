@@ -128,8 +128,10 @@
 \begin{center}
     \textbf{\Huge \scshape Seanrei Ethan Valdeabella} \\ \vspace{1pt}
     \small \ifx\phone\empty\else \phone{} $|$ \fi
-    \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}} $|$
+    \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}}
+    \ifx\phone\empty $|$ \else \\ \fi
     \href{https://github.com/Shibarashii}{\underline{github.com/Shibarashii}} $|$
+    \href{https://linkedin.com/in/seanrei-valdeabella/}{\underline{linkedin.com/in/seanrei-valdeabella}} $|$
     \href{https://shibarashii.me/}{\underline{shibarashii.me}}
 \end{center}
 
@@ -342,6 +344,8 @@
 
 %-----------COURSES-----------
 % From completions/Course Certificates, plus Introduction to GitHub. Add a course here when a new PDF lands there.
+% Start Courses on its own page so the course lists never split across pages.
+\newpage
 \section{Courses}
   \resumeSubHeadingListStart
     \resumeGroup{Meta}
