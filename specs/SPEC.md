@@ -94,7 +94,7 @@ The last three were listed as web applications before this revision. They are Wi
 | `accomplishments/DOST OJT Certificate of Completion.pdf` | Experience → Work & Internships (the OJT entry's PDF link) |
 | `accomplishments/Introduction to Github.pdf` | Credentials → Course Completions → Courses (hand-listed, since its name has no date) |
 | _(no file)_ Civil Service Professional | Credentials → Eligibility (card, no PDF) |
-| `curriculum_vitae/src/CurriculumVitae.pdf` | Header "CV" link |
+| `curriculum_vitae/src/SeanreiEthan_Valdeabella_CV.pdf` | Header "CV" link |
 
 ## Tech Stack
 - React 19 + TypeScript + Vite (the `react-ts` template). Node 24 / npm 12.

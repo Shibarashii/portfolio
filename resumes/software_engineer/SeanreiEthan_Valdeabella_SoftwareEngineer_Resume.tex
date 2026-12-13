@@ -116,8 +116,8 @@
 
 \begin{document}
 
-% One-page resume for AI engineering roles. A pick from
-% curriculum_vitae/src/CurriculumVitae.tex, which is the master record:
+% One-page resume for software engineer and software developer roles. A pick from
+% curriculum_vitae/src/SeanreiEthan_Valdeabella_CV.tex, which is the master record:
 % change the CV first, then copy the change here. Nothing here is new.
 
 %----------HEADING----------
@@ -173,15 +173,26 @@
 \section{Projects}
     \resumeSubHeadingListStart
 
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/Shibarashii/pc-flipper-toolkit}{\underline{PC Flipper Toolkit}}} $|$
+        \emph{React, TypeScript, Django REST Framework, PostgreSQL} $|$
+        \href{https://pc-flipper-toolkit.vercel.app}{\underline{pc-flipper-toolkit.vercel.app}}}
+        {2026}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack app that tracks each PC build from planning to sold: its parts, bundles and extra costs, with the profit and margin as they add up.}
+            \resumeItem{Searches the EasyPC and PC Express catalogues while a part is edited, fills in the chosen price and shop, and writes the build as a Facebook Marketplace post.}
+            \resumeItem{Stores money as Decimal and sends it as strings, so totals are exact to the centavo; runs on Vercel, Render (API) and Neon, with a demo that needs no sign-up.}
+          \resumeItemListEnd
+
       % Private repo, so no source link.
       \resumeProjectHeading
         {\textbf{Visually Learn Anything} $|$
         \emph{TypeScript, Claude Code, Subagents, Remotion, ElevenLabs}}
         {2026}
           \resumeItemListStart
-            \resumeItem{Built a Claude Code plugin that generates explainer videos built on evidence-based instructional design: an eight-step agent workflow turns ``how does X work?'' into a narrated, captioned lesson, researched from the web with a source cited for every fact.}
-            \resumeItem{Designed a render-review loop: measured geometry lints each frame, a critic subagent rules each flag and returns JSON fixes (two rounds at most), and a ``mute test'' subagent must explain the topic from frames alone; cut image cost per frame by about 55\%.}
-            \resumeItem{Grounded every design rule in 28 cited sources, from learning research (Mayer's multimedia principles, Merrill's First Principles) to AI video-agent papers, and cached narration so edits re-record only changed sentences.}
+            \resumeItem{Built a Claude Code plugin that turns ``how does X work?'' into a short narrated, captioned video through an eight-step agent workflow, with a source cited for every fact.}
+            \resumeItem{Designed a render-review loop: measured geometry lints each frame, and a critic subagent rules each flag and returns JSON fixes (two rounds at most); cut image cost per frame by about 55\%.}
+            \resumeItem{Caches each narrated sentence, so re-renders pay only for changed sentences, with a free local voice (Kokoro) when there is no ElevenLabs key.}
           \resumeItemListEnd
 
       % Private repo, so no source link. Keep the system's real name and school off the resume.
@@ -190,9 +201,8 @@
         \emph{React, TypeScript, Express, SQLite, Ollama, Qwen 3.5 9B}}
         {2026}
           \resumeItemListStart
-            \resumeItem{Built a five-stage local LLM pipeline (Qwen 3.5 9B through Ollama): quality gate, title check against past theses, LLM idea check, scoring with an answer check and one retry, and verdict.}
-            \resumeItem{Caught 13 of 13 known duplicates and verified about 80\% of the model's quotes in the source paper; no student paper leaves the machine.}
-            \resumeItem{Evaluated scores against real panel ratings with rules set before testing; a score calibration got pass/fail right for 17 of 23 papers it was not fitted on, against 12 for always guessing the most common result.}
+            \resumeItem{Built a five-stage local LLM pipeline that scores a thesis concept paper the way a panelist would, with weaknesses quoted from the paper and an improvement plan.}
+            \resumeItem{Runs the model locally through Ollama, so no student paper is sent to an online AI service; covered by 157 automated tests.}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -200,18 +210,8 @@
         \emph{Python, PyTorch, CNNs, ViT, Grad-CAM}}
         {September 2025 -- November 2025}
           \resumeItemListStart
-            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, SwinV2-T vision transformer) on 7,258 dermatologist-verified images of 10 nail features; the thesis won Best in Thesis.}
-            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1 with ConvNeXt-Tiny and gradual layer unfreezing, up from a 74.92\% VGG-16 baseline; handled class imbalance with weighted cross-entropy, AdamW, and early stopping.}
-            \resumeItem{Built evaluation (precision, recall, F1, confusion matrices) and Grad-CAM interpretability tools; predictions feed a Bayesian inference engine that ranks likely systemic diseases.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-        {\textbf{\href{https://github.com/khat001/DAMA-Filipino-Braille-Converter}{\underline{DAMA Braille Converter}}} $|$
-        \emph{Python, YOLOv11, Flask, OpenCV, Llama 3.3 (Groq)}}
-        {December 2025}
-          \resumeItemListStart
-            \resumeItem{Trained a YOLOv11s detector on 67 Braille classes (99.29\% mAP@50, 87.17\% mAP@50-95, 98.45\% precision, 98.01\% recall), published on Hugging Face, for an OCR system that detects Filipino and English Grade 1 Braille.}
-            \resumeItem{Converts detections to text with LLM post-correction through Llama 3.3 70B on the Groq API.}
+            \resumeItem{Trained and compared five ImageNet-pretrained models (VGG-16, ResNet-50, EfficientNetV2-S, ConvNeXt-Tiny, SwinV2-T) on 7,258 dermatologist-verified images of 10 nail features; the thesis won Best in Thesis.}
+            \resumeItem{Reached 88.93\% accuracy and 88.52\% F1 with ConvNeXt-Tiny and gradual layer unfreezing, up from a 74.92\% VGG-16 baseline; built configurable model factories to run every experiment from one codebase.}
           \resumeItemListEnd
 
     \resumeSubHeadingListEnd
@@ -222,7 +222,7 @@
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Certifications}{: ITS Software Development (Certiport); TOPCIT Level 2; Civil Service Professional Eligibility} \\
-     \textbf{Certificates}{: Google AI Essentials; Google Prompting Essentials; Google Cloud Intro to LLMs; Meta Full Stack}
+     \textbf{Certificates}{: Meta Full Stack Developer; Meta Back-End Developer; Meta Front-End Developer; Google AI Essentials; Google Prompting Essentials}
     }}
  \end{itemize}
 
@@ -231,9 +231,10 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{AI and Machine Learning}{: PyTorch, scikit-learn, pandas, NumPy, Ollama, Claude Code, Google Colab} \\
-     \textbf{Web and Data}{: Node.js, Express.js, Django, Kafka, React, PostgreSQL, SQLite, Docker, Vercel, Render} \\
-     \textbf{Languages and Tools}{: Python, TypeScript, JavaScript, C\#, SQL, Jest, Git, Postman, Linux}
+     \textbf{Languages}{: Python, TypeScript, JavaScript, SQL, C\#} \\
+     \textbf{Frameworks}{: Django, Django REST Framework, Flask, React, Node.js, Express.js, PyTorch} \\
+     \textbf{Data and Infrastructure}{: PostgreSQL, MySQL, SQLite, Apache Kafka, Docker, Vercel, Render} \\
+     \textbf{Tools}{: Git, Jest, Postman, Linux, VS Code, Claude Code, Ollama}
     }}
  \end{itemize}
 

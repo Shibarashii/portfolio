@@ -1,0 +1,70 @@
+%-------------------------
+% Cover letter for JPMorganChase's Fresh Graduates Talent Pooling (Metro Manila).
+% Header matches the resumes (Jake Gutierrez template, MIT). Every claim about
+% skills and experience is drawn from curriculum_vitae/src/SeanreiEthan_Valdeabella_CV.tex, the master
+% record: change the CV first, then the letter. Nothing here is new.
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\addtolength{\oddsidemargin}{-0.25in}
+\addtolength{\evensidemargin}{-0.25in}
+\addtolength{\textwidth}{0.5in}
+\addtolength{\topmargin}{-.25in}
+\addtolength{\textheight}{0.5in}
+
+\urlstyle{same}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+%----------HEADING----------
+% Phone number: only in a private build (scripts/build_private.sh), read from
+% records/contact.tex, which git ignores. The committed PDF never has it.
+\def\phone{}
+\ifdefined\withphone
+  \IfFileExists{../../records/contact.tex}{\input{../../records/contact.tex}}
+    {\errmessage{records/contact.tex is missing; see scripts/build_private.sh}}
+\fi
+
+\begin{center}
+    \textbf{\Huge \scshape Seanrei Ethan Valdeabella} \\ \vspace{1pt}
+    \small \ifx\phone\empty\else \phone{} $|$ \fi
+    \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}}
+    \ifx\phone\empty $|$ \else \\ \fi
+    \href{https://github.com/Shibarashii}{\underline{github.com/Shibarashii}} $|$
+    \href{https://linkedin.com/in/seanrei-valdeabella/}{\underline{linkedin.com/in/seanrei-valdeabella}} $|$
+    \href{https://shibarashii.me/}{\underline{shibarashii.me}}
+\end{center}
+
+\vspace{6pt}
+December 13, 2026
+
+Hiring Team \\
+JPMorganChase \\
+Bonifacio Global City, Taguig
+
+Dear Hiring Team,
+
+My father has always spoken highly of JPMorganChase, and when I saw that your Fresh Graduates program trains new graduates across many teams, I wanted to start my career here. I graduated in July 2026 with a BS in Computer Science, major in Intelligent Systems, from Laguna State Polytechnic University, and I hope to be matched to an AI engineering team first, or to a full-stack development team.
+
+The AI work I am proudest of is about making a model's output something people can check. My Thesis Proposal Reviewer scores a student's concept paper the way a panelist would. It runs a local model, so no student paper is sent to an online AI service, and every weakness it reports is quoted from the paper; about 80\% of those quotes were verified against the text. Before trusting its scores, I tested them against real panel ratings, with the pass rules fixed before testing and simple baselines to beat. In Visually Learn Anything, a Claude Code plugin that turns ``how does X work?'' into a narrated video, every fact cites a source, and a critic agent reviews the rendered frames. When the first full run spent about 530,000 tokens on that review, I measured where the cost went and cut it by about 55\%. In a bank, an AI tool is only useful if its answers can be checked, its data stays where it belongs, and its cost is known, and those are the habits I want to bring.
+
+On the full-stack side, I built PC Flipper Toolkit with Django REST Framework and React. It tracks each PC build from planning to sale, with parts, costs, profit, and margin. I store money as exact decimals and send it as strings, so totals stay correct to the centavo. As a back-end developer intern at the Department of Science and Technology, I built microservices with Node.js and Kafka on a real team: turning user stories into features, reviewing code, and running knowledge-transfer sessions.
+
+I also want to learn how finance works, beyond what I have read on my own, and working at a bank is the best place I can think of to do that while building software. I am ready to work onsite in BGC and to follow US business hours.
+
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Sincerely, \\[6pt]
+Seanrei Ethan Valdeabella
+
+\end{document}
