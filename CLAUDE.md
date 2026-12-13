@@ -3,8 +3,9 @@
 This repo holds two things: Seanrei Valdeabella's portfolio documents, and the portfolio website that shows them.
 
 ## Layout
-- `curriculum_vitae/src/CurriculumVitae.tex`: the CV source (Jake Gutierrez resume template, MIT). The built `CurriculumVitae.pdf` sits next to it and is committed.
-- `resumes/<focus>/`: one-page resumes picked from the CV for a kind of job, each a `.tex` with its built PDF committed beside it. `resumes/ai_engineering/ResumeAIEngineering.tex` is for AI engineering roles (added 2026-12-08).
+- `curriculum_vitae/src/SeanreiEthan_Valdeabella_CV.tex`: the CV source (Jake Gutierrez resume template, MIT). The built `SeanreiEthan_Valdeabella_CV.pdf` sits next to it and is committed.
+- `resumes/<focus>/`: one-page resumes picked from the CV for a kind of job, each a `.tex` with its built PDF committed beside it. `resumes/ai_engineering/SeanreiEthan_Valdeabella_AIEngineer_Resume.tex` is for AI engineering roles (added 2026-12-08); `resumes/python_developer/SeanreiEthan_Valdeabella_PythonDeveloper_Resume.tex` is for Python developer roles (added 2026-12-13); `resumes/software_engineer/SeanreiEthan_Valdeabella_SoftwareEngineer_Resume.tex` is for software engineer and software developer roles (added 2026-12-13).
+- `cover_letters/<company_role>/`: one-page cover letters, one folder per application, each `SeanreiEthan_Valdeabella_CoverLetter.tex` with its built PDF beside it (added 2026-12-13). Same header as the resumes, and every claim drawn from the CV. First: `cover_letters/jpmorganchase_fresh_graduates/`.
 - `completions/Course Certificates/`, `completions/Specialization Certificates/`: course and specialization certificates (Meta, Google, IBM, Cisco).
 - `certifications/<Name>/`: industry certifications (ITS Software Development). Score reports hold personal details, so they are gitignored and never published (decided 2026-11-22).
 - `accomplishments/`: awards, OJT, research congress, TOPCIT and similar.
@@ -12,7 +13,8 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 - `records/`: local only and gitignored, never pushed (added 2026-12-08). `records/contact.tex` holds Seanrei's phone number as one line, `\def\phone{...}`. Private details go here, not in the repo.
 
 ## Conventions
-- The CV is the master record of Seanrei's skills, experience and accomplishments (decided 2026-11-28). The website and any future one-page resumes are drawn from it, so a change goes into `CurriculumVitae.tex` first, then the site. A resume is a short pick from the CV, never a separate source.
+- The CV is the master record of Seanrei's skills, experience and accomplishments (decided 2026-11-28). The website and any future one-page resumes are drawn from it, so a change goes into the CV's `.tex` first, then the site. A resume is a short pick from the CV, never a separate source.
+- CV and resume files are named `SeanreiEthan_Valdeabella_CV` and `SeanreiEthan_Valdeabella_<Role>_Resume`, with the role in PascalCase (e.g. `PythonDeveloper`), for both the `.tex` and the PDF (decided 2026-12-13). The PDF is what employers download, so the name is for them.
 - Certificate files are named `YYYY-MM-DD. Issuer Title.pdf`, where the date is the completion date. The website should parse its listings from these names, not from a hand-kept copy.
 - Folder names are `snake_case`. File names are left human-readable.
 - Agent-written markdown (intents, specs, plans, ADRs) goes in `specs/`, never `docs/`. When a skill says `docs/...`, use `specs/...` instead (e.g. `docs/intent/x.md` becomes `specs/intent/x.md`). This also applies to `tasks/`: the plan is `specs/plan.md` and the task list is `specs/todo.md`.
@@ -20,9 +22,9 @@ This repo holds two things: Seanrei Valdeabella's portfolio documents, and the p
 - PDFs are the source of truth. Don't rename or move them without asking, because the website and outside links may point at them.
 
 ## Commands
-- Build the CV: `cd curriculum_vitae/src && latexmk -pdf CurriculumVitae.tex` (pdflatex, TeX Live).
-- Build a resume the same way from its folder, e.g. `cd resumes/ai_engineering && latexmk -pdf ResumeAIEngineering.tex`. Keep each resume to one page.
-- Build a copy with the phone number in the header: `scripts/build_private.sh resumes/ai_engineering/ResumeAIEngineering.tex` (or the CV's `.tex`). It reads `records/contact.tex` and writes `<Name>-private.pdf` beside the source, which is gitignored. The normal build never shows the number, so the committed PDFs stay without it.
+- Build the CV: `cd curriculum_vitae/src && latexmk -pdf SeanreiEthan_Valdeabella_CV.tex` (pdflatex, TeX Live).
+- Build a resume the same way from its folder, e.g. `cd resumes/ai_engineering && latexmk -pdf SeanreiEthan_Valdeabella_AIEngineer_Resume.tex`. Keep each resume to one page. Cover letters build the same way from their folder, and `scripts/build_private.sh` works on them too.
+- Build a copy with the phone number in the header: `scripts/build_private.sh resumes/ai_engineering/SeanreiEthan_Valdeabella_AIEngineer_Resume.tex` (or the CV's `.tex`). It reads `records/contact.tex` and writes `records/<Name>.pdf`, same clean name, gitignored with the rest of `records/`. The normal build never shows the number, so the committed PDFs stay without it.
 - Clean the CV build files: `latexmk -c`. Build output other than the PDF is gitignored.
 
 ## Website
@@ -46,6 +48,6 @@ Do this before changing anything in the Figma file, so new work matches what is 
 
 ## Boundaries
 - The CV holds personal contact details. Never send its contents, or the PDFs, to outside services unless asked.
-- Never commit, push or publish anything from `records/` or any `*-private.pdf`.
+- Never commit, push or publish anything from `records/` or any `*-private.pdf`. A CV or resume PDF outside `records/` must never hold the phone number.
 - Never commit secrets or `.env` files.
 - Ask before adding a dependency to the website.

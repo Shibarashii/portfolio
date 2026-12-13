@@ -6,7 +6,7 @@ import introToGithubPdf from '../../accomplishments/Introduction to Github.pdf?u
 import topcit from '../../accomplishments/TOPCIT Certificate.pdf?url'
 import itsPreview from '../../certifications/ITS Software Development/ITS Software Development Certification.pdf?preview=560'
 import itsCertificate from '../../certifications/ITS Software Development/ITS Software Development Certification.pdf?url'
-import cv from '../../curriculum_vitae/src/CurriculumVitae.pdf?url'
+import cv from '../../curriculum_vitae/src/SeanreiEthan_Valdeabella_CV.pdf?url'
 import drawnCertificate from './figures/certificate.svg'
 import nailFigure from './figures/nail-feature-classifier.svg'
 import photoFile from './photo.webp'
