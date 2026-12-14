@@ -175,8 +175,8 @@ export const projects: Group<Project>[] = [
         ],
       },
       {
-        // Private repo, so no source link.
         title: 'Visually Learn Anything',
+        repo: 'https://github.com/Shibarashii/visually-learn-anything',
         summary: 'A Claude Code plugin that generates explainer videos built on evidence-based instructional design: ask “how does X work?” and get a short narrated video.',
         stack: ['TypeScript', 'Claude Code', 'Subagents', 'Remotion', 'ElevenLabs', 'Kokoro'],
         dates: '2026',
