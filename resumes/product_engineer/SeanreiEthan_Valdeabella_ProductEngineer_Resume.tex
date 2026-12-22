@@ -1,0 +1,248 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+% Keeps a heading on the same page as the first lines under it
+\usepackage{needspace}
+\usepackage{multicol}
+\raggedcolumns
+\setlength{\multicolsep}{0pt}
+\let\oldProjectHeading\resumeProjectHeading
+\renewcommand{\resumeProjectHeading}[2]{\needspace{4\baselineskip}\oldProjectHeading{#1}{#2}}
+
+% A small label that groups the entries under it, like the website's groups
+\newcommand{\resumeGroup}[1]{\item[]\hspace{-0.15in}\textbf{\small #1}\vspace{-4pt}}
+
+\begin{document}
+
+% One-page resume for product engineer roles (full-stack, AI-assisted). A pick from
+% curriculum_vitae/src/SeanreiEthan_Valdeabella_CV.tex, which is the master record:
+% change the CV first, then copy the change here. Nothing here is new.
+
+%----------HEADING----------
+% Phone number: only in a private build (scripts/build_private.sh), read from
+% records/contact.tex, which git ignores. The committed PDF never has it.
+\def\phone{}
+\ifdefined\withphone
+  \IfFileExists{../../records/contact.tex}{\input{../../records/contact.tex}}
+    {\errmessage{records/contact.tex is missing; see scripts/build_private.sh}}
+\fi
+
+\begin{center}
+    \textbf{\Huge \scshape Seanrei Ethan Valdeabella} \\ \vspace{1pt}
+    \small \ifx\phone\empty\else \phone{} $|$ \fi
+    \href{mailto:seanrei.ethan23@gmail.com}{\underline{seanrei.ethan23@gmail.com}}
+    \ifx\phone\empty $|$ \else \\ \fi
+    \href{https://github.com/Shibarashii}{\underline{github.com/Shibarashii}} $|$
+    \href{https://linkedin.com/in/seanrei-valdeabella/}{\underline{linkedin.com/in/seanrei-valdeabella}} $|$
+    \href{https://shibarashii.me/}{\underline{shibarashii.me}}
+\end{center}
+% The phone adds a header line; take the space back so it stays one page
+\ifx\phone\empty\else \vspace{-8pt} \fi
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Laguna State Polytechnic University}{Santa Cruz, Laguna, Philippines}
+      {Bachelor of Science in Computer Science, Major in Intelligent Systems, GPA: 1.38}{July 2026}
+      \resumeItemListStart
+        \resumeItem{Best in Thesis; 2026 Intercollegiate Student Research Congress Participant; DOST Scholar (2022 -- 2026)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Back-End Developer Intern}{January 2026 -- April 2026}
+      {Department of Science and Technology}{Remote, based in Taguig City, Philippines}
+      \resumeItemListStart
+        \resumeItem{Developed microservices and REST APIs in TypeScript and Node.js, with Apache Kafka for messaging.}
+        \resumeItem{Implemented user stories across backend services, translating requirements into features.}
+        \resumeItem{Wrote unit tests with Jest, and reviewed code for maintainability and performance.}
+        \resumeItem{Ran knowledge-transfer sessions on backend systems for peers and new team members.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------LEADERSHIP-----------
+\section{Leadership}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Team Leader and Lead Developer} $|$ \emph{Software Engineering project, LSPU Santa Cruz}}{2025 -- 2026}
+      \resumeItemListStart
+        \resumeItem{Assigned tasks and tracked priorities, wrote most of the codebase, and reviewed teammates' code before merging.}
+      \resumeItemListEnd
+    \resumeProjectHeading
+      {\textbf{Project Manager and Machine Learning Engineer} $|$ \emph{Undergraduate thesis, LSPU Santa Cruz}}{2025 -- 2026}
+      \resumeItemListStart
+        \resumeItem{Directed a three-person team's scope, roles, deadlines and progress updates; the thesis won Best in Thesis.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+      % Private repo, so no source link. Keep the system's real name and school off the resume.
+      \resumeProjectHeading
+        {\textbf{Thesis Proposal Reviewer} $|$
+        \emph{React, TypeScript, Express (Node.js), SQLite, Ollama, Qwen 3.5 9B}}
+        {2026}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack app that scores a thesis concept paper the way a panelist would, with weaknesses quoted from the paper and an improvement plan, for students and faculty.}
+            \resumeItem{Validated the AI's output instead of trusting it: verified about 80\% of its quotes against the paper's text, caught 13 of 13 known duplicates, and tested scores against real panel ratings with pass rules set before testing.}
+            \resumeItem{Runs the model locally through Ollama, so no student paper is sent to an online AI service; covered by 157 automated tests.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/Shibarashii/pc-flipper-toolkit}{\underline{PC Flipper Toolkit}}} $|$
+        \emph{React, TypeScript, Django REST Framework, PostgreSQL} $|$
+        \href{https://pc-flipper-toolkit.vercel.app}{\underline{pc-flipper-toolkit.vercel.app}}}
+        {2026}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack app for PC resellers that tracks each build from planning to sold: its parts, bundles and extra costs, with the profit and margin as they add up.}
+            \resumeItem{Searches the EasyPC and PC Express catalogues while a part is edited, fills in the chosen price and shop, and writes the build as a Facebook Marketplace post.}
+            \resumeItem{Stores money as Decimal and sends it as strings, so totals are exact to the centavo; deployed on Vercel, Render (API) and Neon, with a demo that needs no sign-up.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/Shibarashii/visually-learn-anything}{\underline{Visually Learn Anything}}} $|$
+        \emph{TypeScript, Claude Code, Subagents, Remotion, ElevenLabs}}
+        {2026}
+          \resumeItemListStart
+            \resumeItem{Built an open-source Claude Code plugin that turns ``how does X work?'' into a short narrated, captioned video through an eight-step agent workflow, with a source cited for every fact.}
+            \resumeItem{Designed a render-review loop: measured geometry lints each frame, and a critic subagent rules each flag and returns JSON fixes (two rounds at most); cut image cost per frame by about 55\%.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+        {\textbf{\href{https://github.com/Shibarashii/task-management-system}{\underline{Task Management System}}} $|$
+        \emph{C\#, .NET, Windows Forms, MySQL, SendGrid}}
+        {December 2023}
+          \resumeItemListStart
+            \resumeItem{Authored the database schema and SQL deployment scripts, and implemented role-based access control, deadline-driven status updates, and a soft-delete cascade that prevents orphaned records.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Frontend}{: React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite} \\
+     \textbf{Backend}{: Node.js, Express.js, Django REST Framework, Python, Apache Kafka} \\
+     \textbf{Databases}{: PostgreSQL, MySQL, SQLite} \\
+     \textbf{AI-Assisted Development}{: Claude Code, Antigravity, Ollama} \\
+     \textbf{Testing and Delivery}{: Git, Jest, Postman, Docker, Vercel, Render}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

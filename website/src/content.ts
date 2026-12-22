@@ -294,7 +294,7 @@ export const experience: Group<Role>[] = [
     heading: 'Leadership',
     items: [
       {
-        role: 'Project Manager and Model Developer',
+        role: 'Project Manager and Machine Learning Engineer',
         org: 'Undergraduate Thesis, LSPU Santa Cruz',
         start: '2025',
         end: '2026',
