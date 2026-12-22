@@ -296,8 +296,8 @@ export const experience: Group<Role>[] = [
       {
         role: 'Project Manager and Machine Learning Engineer',
         org: 'Undergraduate Thesis, LSPU Santa Cruz',
-        start: '2025',
-        end: '2026',
+        start: 'May 2025',
+        end: 'May 2026',
         bullets: [
           'Directed a three-person project team, coordinating task assignments, roles, deadlines, project scope, and timeline.',
           'Managed team communication and served as the central point for progress updates, task coordination, and conflict resolution.',
@@ -308,8 +308,8 @@ export const experience: Group<Role>[] = [
       {
         role: 'Team Leader, Lead Developer',
         org: 'Software Engineering, LSPU Santa Cruz',
-        start: '2025',
-        end: '2026',
+        start: '2024',
+        end: '2025',
         bullets: [
           'Oversaw project progress by coordinating team members, assigning tasks, and tracking development priorities.',
           'Contributed the majority of the codebase, implementing core features and functionality.',
@@ -441,7 +441,7 @@ export const credentials: Group<Credential>[] = [
   {
     heading: 'Awards & Recognition',
     items: [
-      { title: 'Best in Thesis', issuer: 'Laguna State Polytechnic University' },
+      { title: 'Best Thesis in Computer Science (LSPU Santa Cruz)', issuer: 'Laguna State Polytechnic University' },
       {
         title: '2026 Intercollegiate Student Research Congress',
         issuer: 'Laguna State Polytechnic University',
