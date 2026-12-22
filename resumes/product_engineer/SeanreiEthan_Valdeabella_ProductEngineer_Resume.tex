@@ -148,9 +148,6 @@
     \resumeSubheading
       {Laguna State Polytechnic University}{Santa Cruz, Laguna, Philippines}
       {Bachelor of Science in Computer Science, Major in Intelligent Systems, GPA: 1.38}{July 2026}
-      \resumeItemListStart
-        \resumeItem{Best in Thesis; 2026 Intercollegiate Student Research Congress Participant; DOST Scholar (2022 -- 2026)}
-      \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 
@@ -189,26 +186,15 @@
 \section{Projects}
     \resumeSubHeadingListStart
 
-      % Private repo, so no source link. Keep the system's real name and school off the resume.
-      \resumeProjectHeading
-        {\textbf{Thesis Proposal Reviewer} $|$
-        \emph{React, TypeScript, Express (Node.js), SQLite, Ollama, Qwen 3.5 9B}}
-        {2026}
-          \resumeItemListStart
-            \resumeItem{Built a full-stack app that scores a thesis concept paper the way a panelist would, with weaknesses quoted from the paper and an improvement plan, for students and faculty.}
-            \resumeItem{Validated the AI's output instead of trusting it: verified about 80\% of its quotes against the paper's text, caught 13 of 13 known duplicates, and tested scores against real panel ratings with pass rules set before testing.}
-            \resumeItem{Runs the model locally through Ollama, so no student paper is sent to an online AI service; covered by 157 automated tests.}
-          \resumeItemListEnd
-
       \resumeProjectHeading
         {\textbf{\href{https://github.com/Shibarashii/pc-flipper-toolkit}{\underline{PC Flipper Toolkit}}} $|$
         \emph{React, TypeScript, Django REST Framework, PostgreSQL} $|$
         \href{https://pc-flipper-toolkit.vercel.app}{\underline{pc-flipper-toolkit.vercel.app}}}
         {2026}
           \resumeItemListStart
-            \resumeItem{Built a full-stack app for PC resellers that tracks each build from planning to sold: its parts, bundles and extra costs, with the profit and margin as they add up.}
-            \resumeItem{Searches the EasyPC and PC Express catalogues while a part is edited, fills in the chosen price and shop, and writes the build as a Facebook Marketplace post.}
-            \resumeItem{Stores money as Decimal and sends it as strings, so totals are exact to the centavo; deployed on Vercel, Render (API) and Neon, with a demo that needs no sign-up.}
+            \resumeItem{Designed and shipped a full-stack product for PC resellers that covers the whole resale workflow, from planning a build and pricing its parts to listing and selling it, with profit and margin tracked live.}
+            \resumeItem{Automated the repetitive steps by pulling live part prices from local retailers' catalogues and generating ready-to-post Facebook Marketplace listings.}
+            \resumeItem{Built a React and TypeScript frontend on a Django REST API with exact money handling, and deployed it on Vercel, Render and Neon with a demo that needs no sign-up.}
           \resumeItemListEnd
 
       \resumeProjectHeading
@@ -216,19 +202,24 @@
         \emph{TypeScript, Claude Code, Subagents, Remotion, ElevenLabs}}
         {2026}
           \resumeItemListStart
-            \resumeItem{Built an open-source Claude Code plugin that turns ``how does X work?'' into a short narrated, captioned video through an eight-step agent workflow, with a source cited for every fact.}
-            \resumeItem{Designed a render-review loop: measured geometry lints each frame, and a critic subagent rules each flag and returns JSON fixes (two rounds at most); cut image cost per frame by about 55\%.}
-          \resumeItemListEnd
-
-      \resumeProjectHeading
-        {\textbf{\href{https://github.com/Shibarashii/task-management-system}{\underline{Task Management System}}} $|$
-        \emph{C\#, .NET, Windows Forms, MySQL, SendGrid}}
-        {December 2023}
-          \resumeItemListStart
-            \resumeItem{Authored the database schema and SQL deployment scripts, and implemented role-based access control, deadline-driven status updates, and a soft-delete cascade that prevents orphaned records.}
+            \resumeItem{Created and open-sourced a Claude Code plugin that turns any ``how does X work?'' question into a narrated, captioned explainer video, orchestrating an eight-step AI agent workflow from web research to render.}
+            \resumeItem{Grounded the product in 28 cited sources on learning science and AI video agents, so every lesson follows evidence-based instructional design and every fact names its source.}
+            \resumeItem{Built automated quality control: a render-review loop where critic subagents check the frames and return fixes, then cut its image cost per frame by about 55\%.}
           \resumeItemListEnd
 
     \resumeSubHeadingListEnd
+
+
+%-----------ACHIEVEMENTS AND CERTIFICATIONS-----------
+\section{Achievements, Certifications and Eligibility}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Achievements}{: Best in Thesis; 2026 Intercollegiate Student Research Congress Participant; DOST Scholar} \\
+     \textbf{Certifications}{: ITS Software Development (Certiport); TOPCIT Level 2} \\
+     \textbf{Eligibility}{: Civil Service Professional} \\
+     \textbf{Certificates}{: Meta Full Stack Developer; Meta Back-End Developer; Meta Front-End Developer; Google AI Essentials; Google Prompting Essentials}
+    }}
+ \end{itemize}
 
 
 %-----------TECHNICAL SKILLS-----------
